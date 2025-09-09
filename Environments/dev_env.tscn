@@ -1,0 +1,14 @@
+[gd_scene load_steps=4 format=3 uid="uid://bimdn21uyc4pu"]
+
+[ext_resource type="PackedScene" uid="uid://dh1mjnktvvhfs" path="res://Decode/decode_bot.tscn" id="1_0vnq7"]
+[ext_resource type="PackedScene" uid="uid://duvtabhfd41jj" path="res://Decode/Field/decode_field.tscn" id="1_73s0g"]
+[ext_resource type="PackedScene" uid="uid://xhjjpvxm62tn" path="res://Environments/classroom_env.tscn" id="1_cb4ph"]
+
+[node name="DevEnv" type="Node3D"]
+
+[node name="DecodeBot" parent="." instance=ExtResource("1_0vnq7")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 1, 0.0727185, 1)
+
+[node name="DecodeField" parent="." instance=ExtResource("1_73s0g")]
+
+[node name="ClassroomEnv" parent="." instance=ExtResource("1_cb4ph")]

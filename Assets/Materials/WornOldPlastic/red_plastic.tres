@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" load_steps=3 format=3 uid="uid://dmpe8dc2o7srj"]
+
+[ext_resource type="Texture2D" uid="uid://b6wyn0e5i1aer" path="res://Assets/Materials/WornOldPlastic/worn-old-plastic_normal-ogl.png" id="1_i6rfd"]
+[ext_resource type="Texture2D" uid="uid://bl76fncss4bmr" path="res://Assets/Materials/WornOldPlastic/worn-old-plastic_roughness.png" id="2_fp5rj"]
+
+[resource]
+albedo_color = Color(0.8, 0.1, 0.1, 1)
+roughness_texture = ExtResource("2_fp5rj")
+roughness_texture_channel = 4
+normal_enabled = true
+normal_texture = ExtResource("1_i6rfd")
+uv1_scale = Vector3(2, 2, 2)
+uv1_triplanar = true

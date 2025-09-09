@@ -1,0 +1,25 @@
+[gd_resource type="StandardMaterial3D" load_steps=5 format=3 uid="uid://dddo6nib257kk"]
+
+[ext_resource type="Texture2D" uid="uid://dwum38mq8ea5k" path="res://Assets/Materials/TerrazzoFloorTile/terrazzofloortile_albedo.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://b31376rlx7232" path="res://Assets/Materials/TerrazzoFloorTile/terrazzofloortile_orm.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://bq1h6tq5h2ajf" path="res://Assets/Materials/TerrazzoFloorTile/terrazzofloortile_normal.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://c0cc3ntexijgj" path="res://Assets/Materials/TerrazzoFloorTile/terrazzofloortile_heightmap.png" id="4"]
+
+[resource]
+albedo_color = Color(1, 0.783937, 0.449813, 1)
+albedo_texture = ExtResource("1")
+roughness_texture = ExtResource("2")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3")
+ao_enabled = true
+ao_texture = ExtResource("2")
+heightmap_enabled = true
+heightmap_scale = 0.25
+heightmap_deep_parallax = true
+heightmap_min_layers = 8
+heightmap_max_layers = 32
+heightmap_texture = ExtResource("4")
+uv1_scale = Vector3(0.5, 0.5, 0.5)
+uv1_triplanar = true
+uv2_triplanar = true

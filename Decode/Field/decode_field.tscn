@@ -1,0 +1,75 @@
+[gd_scene load_steps=5 format=3 uid="uid://duvtabhfd41jj"]
+
+[ext_resource type="PackedScene" uid="uid://swmnit2ltbn0" path="res://Decode/Field/red_ramp.blend" id="1_dl4nc"]
+[ext_resource type="PackedScene" uid="uid://ylkohv1sf43c" path="res://Environments/GenericField/field.tscn" id="2_0c226"]
+[ext_resource type="Material" uid="uid://bvh1aq1r7bnd5" path="res://Assets/Materials/WornOldPlastic/blue_plastic.tres" id="2_gp20n"]
+[ext_resource type="Material" uid="uid://dmpe8dc2o7srj" path="res://Assets/Materials/WornOldPlastic/red_plastic.tres" id="3_rx1f3"]
+
+[node name="DecodeField" type="Node3D"]
+
+[node name="blue_ramp" parent="." instance=ExtResource("1_dl4nc")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, 1, -1.67, 0, -0.01)
+
+[node name="Goal Archway, Red - am-5730_red" parent="blue_ramp/Red_Blue Ramp Covers/occurrence of Goal Archway, Red - am-5730_red" index="0"]
+material_override = ExtResource("2_gp20n")
+surface_material_override/0 = ExtResource("2_gp20n")
+
+[node name="Goal Backboard Panel, Red - am-5718_red" parent="blue_ramp/Red_Blue Ramp Covers/occurrence of Goal Backboard Panel, Red - am-5718_red" index="0"]
+material_override = ExtResource("2_gp20n")
+
+[node name="Goal Backboard Panel, Red - am-5718_red_001" parent="blue_ramp/Red_Blue Ramp Covers/occurrence of Goal Backboard Panel, Red - am-5718_red_001" index="0"]
+material_override = ExtResource("2_gp20n")
+
+[node name="Goal Front Panel, Red - am-5716_red" parent="blue_ramp/Red_Blue Ramp Covers/occurrence of Goal Front Panel, Red - am-5716_red" index="0"]
+material_override = ExtResource("2_gp20n")
+
+[node name="Goal Internal Ramp, Red - am-5721_red" parent="blue_ramp/Red_Blue Ramp Covers/occurrence of Goal Internal Ramp, Red - am-5721_red" index="0"]
+material_override = ExtResource("2_gp20n")
+
+[node name="Goal Rear Panel, Red - am-5717_red" parent="blue_ramp/Red_Blue Ramp Covers/occurrence of Goal Rear Panel, Red - am-5717_red" index="0"]
+material_override = ExtResource("2_gp20n")
+
+[node name="Goal Rear Panel, Red - am-5717_red_001" parent="blue_ramp/Red_Blue Ramp Covers/occurrence of Goal Rear Panel, Red - am-5717_red_001" index="0"]
+material_override = ExtResource("2_gp20n")
+
+[node name="Lower Ramp Blocker Small Section, Red - am-5735_red" parent="blue_ramp/Red_Blue Ramp Covers/occurrence of Lower Ramp Blocker Small Section, Red - am-5735_r" index="0"]
+material_override = ExtResource("2_gp20n")
+
+[node name="Lower Ramp Blocker, Red - am-5731_red" parent="blue_ramp/Red_Blue Ramp Covers/occurrence of Lower Ramp Blocker, Red - am-5731_red" index="0"]
+material_override = ExtResource("2_gp20n")
+
+[node name="red_ramp" parent="." instance=ExtResource("1_dl4nc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.67, 0, -0.01)
+
+[node name="Goal Archway, Red - am-5730_red" parent="red_ramp/Red_Blue Ramp Covers/occurrence of Goal Archway, Red - am-5730_red" index="0"]
+surface_material_override/0 = ExtResource("3_rx1f3")
+
+[node name="Goal Backboard Panel, Red - am-5718_red" parent="red_ramp/Red_Blue Ramp Covers/occurrence of Goal Backboard Panel, Red - am-5718_red" index="0"]
+material_override = ExtResource("3_rx1f3")
+
+[node name="Goal Backboard Panel, Red - am-5718_red_001" parent="red_ramp/Red_Blue Ramp Covers/occurrence of Goal Backboard Panel, Red - am-5718_red_001" index="0"]
+material_override = ExtResource("3_rx1f3")
+surface_material_override/0 = ExtResource("2_gp20n")
+
+[node name="Goal Front Panel, Red - am-5716_red" parent="red_ramp/Red_Blue Ramp Covers/occurrence of Goal Front Panel, Red - am-5716_red" index="0"]
+material_override = ExtResource("3_rx1f3")
+
+[node name="Goal Internal Ramp, Red - am-5721_red" parent="red_ramp/Red_Blue Ramp Covers/occurrence of Goal Internal Ramp, Red - am-5721_red" index="0"]
+material_override = ExtResource("3_rx1f3")
+
+[node name="Goal Rear Panel, Red - am-5717_red" parent="red_ramp/Red_Blue Ramp Covers/occurrence of Goal Rear Panel, Red - am-5717_red" index="0"]
+material_override = ExtResource("3_rx1f3")
+
+[node name="Goal Rear Panel, Red - am-5717_red_001" parent="red_ramp/Red_Blue Ramp Covers/occurrence of Goal Rear Panel, Red - am-5717_red_001" index="0"]
+material_override = ExtResource("3_rx1f3")
+
+[node name="Lower Ramp Blocker Small Section, Red - am-5735_red" parent="red_ramp/Red_Blue Ramp Covers/occurrence of Lower Ramp Blocker Small Section, Red - am-5735_r" index="0"]
+material_override = ExtResource("3_rx1f3")
+
+[node name="Lower Ramp Blocker, Red - am-5731_red" parent="red_ramp/Red_Blue Ramp Covers/occurrence of Lower Ramp Blocker, Red - am-5731_red" index="0"]
+material_override = ExtResource("3_rx1f3")
+
+[node name="Field" parent="." instance=ExtResource("2_0c226")]
+
+[editable path="blue_ramp"]
+[editable path="red_ramp"]

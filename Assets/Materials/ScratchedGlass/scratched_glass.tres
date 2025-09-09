@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" load_steps=3 format=3 uid="uid://ndo6acolj855"]
+
+[ext_resource type="Texture2D" uid="uid://cxfebd8kugut8" path="res://Assets/Materials/ScratchedGlass/scratched_glass_orm.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://c3bjj00xnckou" path="res://Assets/Materials/ScratchedGlass/scratched_glass_normal.png" id="3"]
+
+[resource]
+transparency = 1
+albedo_color = Color(1, 1, 1, 0.133333)
+roughness = 0.2
+roughness_texture = ExtResource("2")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3")
+uv1_scale = Vector3(10, 10, 10)
+uv1_triplanar = true

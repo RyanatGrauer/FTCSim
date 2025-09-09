@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://bb0sr7sho2ym7"]
+
+[ext_resource type="Script" uid="uid://qfw7j26krdwt" path="res://Robots/robot.gd" id="1_nkalu"]
+[ext_resource type="PackedScene" uid="uid://duldb8wuxovjm" path="res://HUD/debug_panel.tscn" id="2_lbr7x"]
+
+[node name="Robot" type="CharacterBody3D"]
+collision_mask = 6
+script = ExtResource("1_nkalu")
+
+[node name="Debug" parent="." instance=ExtResource("2_lbr7x")]
