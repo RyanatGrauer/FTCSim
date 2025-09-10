@@ -13,6 +13,7 @@ height = 0.3
 size = Vector3(0.318573, 0.0484619, 0.319336)
 
 [node name="DecodeBot" groups=["player"] instance=ExtResource("1_fu1du")]
+TURN_SPEED = 5
 
 [node name="decode_bot" parent="." index="0" instance=ExtResource("2_bhaqw")]
 

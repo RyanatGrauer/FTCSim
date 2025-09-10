@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://bnitxrtpe78i1"]
+
+[ext_resource type="PackedScene" uid="uid://bonl3d1q5i8o6" path="res://Decode/Models/artifact_purple.gltf" id="1_hy6sb"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_lvj2y"]
+radius = 0.0647165
+
+[node name="PurpleArtifact" type="RigidBody3D"]
+collision_layer = 8
+collision_mask = 15
+mass = 0.2
+
+[node name="mesh" parent="." instance=ExtResource("1_hy6sb")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("SphereShape3D_lvj2y")

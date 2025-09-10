@@ -44,6 +44,44 @@ _subresources={
 }
 },
 "nodes": {
+"PATH:Red_Blue Ramp Covers/Red_Blue Ramp <1>/Internal Ramp <1>/occurrence of Ramp 28in Two-Hole Extrusion - am-5725/Ramp 28in Two-Hole Extrusion - am-5725": {
+"generate/physics": true,
+"physics/layer": 4,
+"physics/mask": 9
+},
+"PATH:Red_Blue Ramp Covers/Red_Blue Ramp <1>/Internal Ramp <1>/occurrence of Ramp 28in Two-Hole Extrusion - am-5725_001/Ramp 28in Two-Hole Extrusion - am-5725_001": {
+"generate/physics": true,
+"physics/layer": 4,
+"physics/mask": 9
+},
+"PATH:Red_Blue Ramp Covers/Red_Blue Ramp <1>/Internal Ramp <1>/occurrence of Ramp 45in One-Hole Extrusion - am-5734_001/Ramp 45in One-Hole Extrusion - am-5734_001": {
+"generate/physics": true,
+"physics/layer": 4,
+"physics/mask": 9,
+"physics/shape_type": 1
+},
+"PATH:Red_Blue Ramp Covers/Red_Blue Ramp <1>/Internal Ramp <1>/occurrence of Ramp 45in One-Hole Extrusion - am-5734_002/Ramp 45in One-Hole Extrusion - am-5734_002": {
+"generate/physics": true,
+"physics/layer": 4,
+"physics/mask": 9,
+"physics/shape_type": 1
+},
+"PATH:Red_Blue Ramp Covers/Red_Blue Ramp <1>/Internal Ramp <1>/occurrence of Ramp 45in Two-Hole Extrusion - am-5733/Ramp 45in Two-Hole Extrusion - am-5733": {
+"generate/physics": true,
+"physics/layer": 4,
+"physics/mask": 9
+},
+"PATH:Red_Blue Ramp Covers/Red_Blue Ramp <1>/Internal Ramp <1>/occurrence of Ramp 45in Two-Hole Extrusion - am-5733_001/Ramp 45in Two-Hole Extrusion - am-5733_001": {
+"generate/physics": true,
+"physics/layer": 4,
+"physics/mask": 9
+},
+"PATH:Red_Blue Ramp Covers/Red_Blue Ramp <1>/Red Gate Lever <1>/occurrence of Gate Arm - am-5728a/Gate Arm - am-5728a": {
+"generate/physics": true,
+"physics/layer": 4,
+"physics/mask": 9,
+"physics/shape_type": 0
+},
 "PATH:Red_Blue Ramp Covers/occurrence of Goal Archway, Red - am-5730_red/Goal Archway, Red - am-5730_red": {
 "generate/physics": true,
 "physics/layer": 4,
@@ -69,6 +107,12 @@ _subresources={
 },
 "PATH:Red_Blue Ramp Covers/occurrence of Goal Internal Ramp, Red - am-5721_red/Goal Internal Ramp, Red - am-5721_red": {
 "generate/physics": true
+},
+"PATH:Red_Blue Ramp Covers/occurrence of Goal Rear Panel, Red - am-5717_red/Goal Rear Panel, Red - am-5717_red": {
+"generate/physics": true,
+"physics/layer": 4,
+"physics/mask": 13,
+"physics/shape_type": 1
 },
 "PATH:Red_Blue Ramp Covers/occurrence of Goal Rear Panel, Red - am-5717_red_001/Goal Rear Panel, Red - am-5717_red_001": {
 "generate/physics": true,

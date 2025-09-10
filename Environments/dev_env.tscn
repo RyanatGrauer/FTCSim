@@ -1,14 +1,24 @@
-[gd_scene load_steps=4 format=3 uid="uid://bimdn21uyc4pu"]
+[gd_scene load_steps=5 format=3 uid="uid://bimdn21uyc4pu"]
 
 [ext_resource type="PackedScene" uid="uid://dh1mjnktvvhfs" path="res://Decode/decode_bot.tscn" id="1_0vnq7"]
 [ext_resource type="PackedScene" uid="uid://duvtabhfd41jj" path="res://Decode/Field/decode_field.tscn" id="1_73s0g"]
 [ext_resource type="PackedScene" uid="uid://xhjjpvxm62tn" path="res://Environments/classroom_env.tscn" id="1_cb4ph"]
+[ext_resource type="PackedScene" uid="uid://bnitxrtpe78i1" path="res://Decode/Models/purple_artifact.tscn" id="4_nouyc"]
 
 [node name="DevEnv" type="Node3D"]
 
 [node name="DecodeBot" parent="." instance=ExtResource("1_0vnq7")]
-transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 1, 0.0727185, 1)
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 1, 0.0727185, -1.23845)
 
 [node name="DecodeField" parent="." instance=ExtResource("1_73s0g")]
 
 [node name="ClassroomEnv" parent="." instance=ExtResource("1_cb4ph")]
+
+[node name="PurpleArtifact" parent="." instance=ExtResource("4_nouyc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.64843, 1.33479, -1.5667)
+
+[node name="PurpleArtifact2" parent="." instance=ExtResource("4_nouyc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.61377, 2.07652, -1.58914)
+
+[node name="PurpleArtifact3" parent="." instance=ExtResource("4_nouyc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.56378, 1.79828, -1.65231)
