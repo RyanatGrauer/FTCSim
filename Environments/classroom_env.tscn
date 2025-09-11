@@ -1,10 +1,11 @@
-[gd_scene load_steps=16 format=3 uid="uid://xhjjpvxm62tn"]
+[gd_scene load_steps=17 format=3 uid="uid://xhjjpvxm62tn"]
 
 [ext_resource type="Texture2D" uid="uid://b30toohfiwu8d" path="res://Assets/HDRs/kloofendal_48d_partly_cloudy_puresky_4k.exr" id="1_kw7ga"]
 [ext_resource type="PackedScene" uid="uid://duvtcx3j70cwe" path="res://Environments/classroom_env.blend" id="1_sbnum"]
 [ext_resource type="Texture2D" uid="uid://vtescg2qpsvh" path="res://Assets/Materials/RoughCastStucco/StuccoRoughCast001_NRM_2K_METALNESS.png" id="2_utsmb"]
 [ext_resource type="Texture2D" uid="uid://beuoyry24mon4" path="res://Assets/Materials/RoughCastStucco/StuccoRoughCast001_ROUGHNESS_2K_METALNESS.png" id="3_kw7ga"]
 [ext_resource type="Material" uid="uid://capj64rwfm3lq" path="res://Assets/Materials/WispyMeadow/wispymeadow.tres" id="4_n072q"]
+[ext_resource type="Texture2D" uid="uid://b4p35nj0a5ig7" path="res://Assets/Materials/RoughCastStucco/StuccoRoughCast001_AO_2K_METALNESS.png" id="4_p7ams"]
 [ext_resource type="Material" uid="uid://dddo6nib257kk" path="res://Assets/Materials/TerrazzoFloorTile/terrazzofloortile.tres" id="5_p7ams"]
 [ext_resource type="Material" uid="uid://cmg37ix408ie8" path="res://Assets/Materials/BrushedAluminum/brushedaluminum.tres" id="6_s01x4"]
 [ext_resource type="Material" uid="uid://bx2u0ydjmfmsw" path="res://Assets/Materials/TexturedWood/texturedwood.tres" id="7_6fm7m"]
@@ -31,6 +32,9 @@ roughness_texture = ExtResource("3_kw7ga")
 normal_enabled = true
 normal_scale = 0.25
 normal_texture = ExtResource("2_utsmb")
+ao_enabled = true
+ao_texture = ExtResource("4_p7ams")
+uv1_scale = Vector3(4, 4, 4)
 uv1_triplanar = true
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hgrgb"]
